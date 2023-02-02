@@ -1,0 +1,13 @@
+# Build outputs
+bin/
+
+# Java
+*.class
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+*.iml
+.vscode/
